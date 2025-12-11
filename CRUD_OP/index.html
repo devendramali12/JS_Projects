@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUD OP</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+
+      .container {
+        width: 100%;
+      }
+
+      .container > section {
+        width: 80%;
+        margin: 50px auto;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      th,
+      td {
+        padding: 10px 20px;
+        border: 1px solid black;
+      }
+
+      th {
+        background: purple;
+        color: white;
+      }
+
+      .add-data {
+        font-size: 25px;
+        font-weight: bold;
+        color: blue;
+        text-decoration: underline;
+        cursor: pointer;
+      }
+
+      .form-container-add {
+        display: none;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(0, 0, 0, 0.5);
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100vh;
+        width: 100vw;
+      }
+
+      .form-control {
+        background: wheat;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 300px;
+        border-radius: 5px;
+        box-shadow: 0px 0px 12px #ccc;
+      }
+
+      .form-control > input {
+        padding: 10px 20px;
+        border-radius: 5px;
+        border: none;
+        outline: none;
+        background: #eee;
+      }
+
+      .form-control > button {
+        padding: 10px 20px;
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+        background: purple;
+        color: white;
+      }
+
+      .form-control h1 {
+        text-align: center;
+        font-size: 25px;
+        color: purple;
+        text-transform: capitalize;
+      }
+
+      .hr {
+        border-bottom: 1px solid purple;
+      }
+
+      .fa-x {
+        position: fixed;
+        top: 15px;
+        right: 15px;
+        color: #ccc;
+        font-size: 25px;
+        cursor: pointer;
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v6.5.1/css/all.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <section>
+        <span class="add-data">Add++</span>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>NAME</th>
+              <th>EMAIL</th>
+              <th>PHONE</th>
+              <th>MORE ACTIONS</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </div>
+    <div class="form-container-add">
+      <i class="fa-solid fa-x"></i>
+      <form class="add-form-data form-control">
+        <h1>Add Data</h1>
+        <div class="hr"></div>
+        <input type="number" name="id" id="id" placeholder="id" />
+        <input type="text" name="name" id="name" placeholder="name" />
+        <input type="email" name="email" id="email" placeholder="email" />
+        <input type="number" name="phone" id="phone" placeholder="phone" />
+        <button type="submit">Add Data</button>
+      </form>
+    </div>
+    <script src="./App.js"></script>
+  </body>
+</html>
